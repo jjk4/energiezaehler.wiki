@@ -1,0 +1,1 @@
+Es muss ein Webserver, am besten Apache mit PHP laufen. Außerdem muss Influxdb installiert und eine Datenbnk erstellt werden und auf Port 8086 laufen.
