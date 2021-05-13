@@ -43,7 +43,7 @@ Die Konfigurationsdatei ist config.php. In dieser lassen sich Zähler und die Da
 ?>
 ```
 
-Unter Zaehler werden die einzelnen Zähler konfiguriert. Zuerst kommt der technische Name. Dieser darf keine Leerzeichen und sollte am besten nur Zahlen, Kleinbuchstaben und Unterstriche (_) enthalten. Innerhalb dieses Arrays lassen sich die Einheit (z.B. kWh oder m³) und der Anzeigename (Kann Leerzeichen, Sonderzeichen, .. enthalten) einstellen. Database ist der Name der Datenbank, in der Daten gespeichert werden sollen. Da ich aktuell Probleme mit dem Einstellen der Zeitzone habe, gibt es hierfür auch noch eine Einstellung. 2 Steht in diesem Fall also für +2 Stunden also deutsche Sommerzeit. negative Zahlen funktionieren hier nicht, da es auch nur vorübergehend ist, bis ich eine Lösung dafür finde.
+Unter Zaehler werden die einzelnen Zähler konfiguriert. Zuerst kommt der technische Name. Dieser darf keine Leerzeichen und sollte am besten nur Zahlen, Kleinbuchstaben und Unterstriche (_) enthalten. Innerhalb dieses Arrays lassen sich die Einheit (z.B. kWh oder m³) und der Anzeigename (Kann Leerzeichen, Sonderzeichen, .. enthalten) einstellen. Database ist der Name der Datenbank, in der Daten gespeichert werden sollen.
 
 Es muss auch in JEDER python Datei in der Zeile
 `client = InfluxDBClient(host='192.168.178.198', port=8086)`
