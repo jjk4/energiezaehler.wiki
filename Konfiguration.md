@@ -36,15 +36,12 @@ Die Konfigurationsdatei ist config.php. In dieser lassen sich Zähler und die Da
 				'unit' => 'kWh',
 			],
 		],
-		'timezone' => '2',
 		'database' => 'energietest',
+		'host' => '192.168.178.198',
+		'port' => '8086',
 		
 	];
 ?>
 ```
 
-Unter Zaehler werden die einzelnen Zähler konfiguriert. Zuerst kommt der technische Name. Dieser darf keine Leerzeichen und sollte am besten nur Zahlen, Kleinbuchstaben und Unterstriche (_) enthalten. Innerhalb dieses Arrays lassen sich die Einheit (z.B. kWh oder m³) und der Anzeigename (Kann Leerzeichen, Sonderzeichen, .. enthalten) einstellen. Database ist der Name der Datenbank, in der Daten gespeichert werden sollen.
-
-Es muss auch in JEDER python Datei in der Zeile
-`client = InfluxDBClient(host='192.168.178.198', port=8086)`
-Host und Port definiert werden. Das soll ab dem nächsten Update nicht mehr so sein.
+Unter Zaehler werden die einzelnen Zähler konfiguriert. Zuerst kommt der technische Name. Dieser darf keine Leerzeichen und sollte am besten nur Zahlen, Kleinbuchstaben und Unterstriche (_) enthalten. Innerhalb dieses Arrays lassen sich die Einheit (z.B. kWh oder m³) und der Anzeigename (Kann Leerzeichen, Sonderzeichen, .. enthalten) einstellen. Database ist der Name der Datenbank, in der Daten gespeichert werden sollen. Host und Port sind host und Port der Datenbank.
