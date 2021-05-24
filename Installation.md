@@ -1,2 +1,1 @@
-Es muss ein Webserver, am besten Apache mit PHP laufen. Außerdem muss Influxdb installiert und eine Datenbank erstellt werden.
-Dann muss die Energiezählersoftware entweder in das Hauptverzeichnis oder in ein Unterverzeichnis geklont werden. 
+Noch in Arbeit...
