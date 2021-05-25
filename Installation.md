@@ -1,7 +1,7 @@
 ## Installation über das Installationsskript
 
 Lade dir das Installationsskript mit 
-`https://raw.githubusercontent.com/jjk4/energiezaehler/main/install.sh`
+`wget https://raw.githubusercontent.com/jjk4/energiezaehler/main/install.sh`
 herunter und führe es mit
 `sudo bash install.sh`
 aus. Das Skript fragt dich nun ein paar Dinge, die du beantworten musst:
