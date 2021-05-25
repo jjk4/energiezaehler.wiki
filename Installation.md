@@ -13,8 +13,12 @@ aus. Das Skript fragt dich nun ein paar Dinge, die du beantworten musst:
 3. **Wie soll die Datenbank heißen?**
     Das ist der Name der Datenbank. du brauchst sie nicht zu erstellen. Das passiert automatisch
 ### Bei entfernter Datenbank
-3. 
-
+3. **Gib die IP oder den Hostname des Servers der Datenbank ein**
+    Die IP des Servers
+4. **Gib den Port des Servers der Datenbank ein**
+    Standard: 8086
+5. **Erstelle auf dem Server eine Datenbank und gib den Namen der Datenbank ein**
+   Name der Datenbank, die du erstellt hast
 
 
 Das war's. Du kannst jetzt den Energiezähler verwenden und [einrichten](https://github.com/jjk4/energiezaehler/wiki/Konfiguration)
