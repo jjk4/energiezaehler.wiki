@@ -18,6 +18,6 @@ Im darauffolgenden Menü wählt man "Exportieren", seinen gewünschten Zähler u
 Die Datei muss ins Webverzeichnis (/var/www/html/energie) kopiert werden.
 Um die Daten dann in die Datenbank zu schreiben,  mit `cd /var/www/html/energie` ins Verzeichnis wechseln und dann folgendes eingeben: 
 
-`sudo -u www-data python3 energiesparkonto.py localhost 8086 file.csv zähler`
+`sudo -u www-data python3 energiesparkonto.py localhost 8086 datenbank benutzername passwort file.csv zähler`
 
-Dabei ist localhost und 8086 der Host/die IP und der Port der Datenbank. Wenn bei der Installation "lokal" gewählt wurde, ist es wie hier localhost und 8086. Zähler ist der technische Name des Zählers. File.csv ist der Name der Datei. Nach wenigen Sekunden ist der Datenimport fertig. Damit die Daten auch zu 100% korrekt angezeigt werden, muss evtl. noch auf Zwischenberechnungen warten, die nach jetzigem Stand einmal am Tag um 12 Uhr stattfinden.
+Dabei ist localhost und 8086 der Host/die IP und der Port der Datenbank. Wenn bei der Installation "lokal" gewählt wurde, ist es wie hier localhost und 8086. Datenbank ist die Datenbank. Benutzername und Passwort sollten klar sein. Diese MÜSSEN angegeben werden. Wenn die Datenbank keinen Passwortschutz hat, ist es egal, was dort angegeben wird, aber es MUSS etwas stehen. Zähler ist der technische Name des Zählers. File.csv ist der Name der Datei. Nach wenigen Sekunden ist der Datenimport fertig. Damit die Daten auch zu 100% korrekt angezeigt werden, muss evtl. noch auf Zwischenberechnungen warten, die nach jetzigem Stand einmal am Tag um 12 Uhr stattfinden.
