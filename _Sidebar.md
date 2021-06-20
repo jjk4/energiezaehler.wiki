@@ -1,2 +1,8 @@
-Software
-Hardware
+# Software
+## Installation
+
+## Verwendung
+
+# Hardware
+
+## Hardwarezähler
