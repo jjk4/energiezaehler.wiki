@@ -1,8 +1,8 @@
 # Software
-## Installation
+### Installation
 
-## Verwendung
+### Verwendung
 
 # Hardware
 
-## Hardwarezähler
+### Hardwarezähler
